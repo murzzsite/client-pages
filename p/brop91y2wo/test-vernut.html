@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Тест: стоит ли возвращать отношения</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2330;--mut:#6b7385;--line:#e6e2d8;--acc:#2f6bff;--accd:#1f4fd1;--ok:#17a34a;--okbg:#e8f7ee;--act:#f59e0b;--actbg:#fff6e0;--soft:#eaf1ff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Onest,system-ui,sans-serif;overflow-x:hidden}
+.top{position:sticky;top:0;z-index:5;background:rgba(246,244,239,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.doc-bar{max-width:680px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px}
+.doc-bar__brand{font-weight:800;font-size:16px;letter-spacing:-.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.doc-bar__actions{display:flex;gap:8px;flex:none}
+.doc-bar__actions a{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px}
+.doc-bar__actions a:hover{background:#f4f7ff}
+.wrap{max-width:680px;margin:0 auto;padding:26px 16px 48px}
+.kick{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(26px,7vw,38px);line-height:1.12;margin:8px 0 14px;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+.lead{color:#39425a;margin:0 0 10px}
+h2{font-size:21px;margin:34px 0 12px;font-weight:700;line-height:1.25}
+h3{font-size:17px;margin:0 0 8px;font-weight:700}
+p,li,.tx{overflow-wrap:anywhere}
+.blk p{margin:0 0 10px;color:#39425a}.note{color:var(--mut);font-size:14.5px}
+a{color:var(--accd)}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+.toc a{font-size:13.5px;padding:6px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.it{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.it>p:last-child{margin-bottom:0}
+.ln{border-radius:14px;padding:10px 14px;margin:0 0 8px}
+.ln.th{background:#f0ede4;margin-right:12%}
+.ln.me{background:var(--soft);margin-left:6%}
+.who{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+.me .who{color:var(--accd)}
+.tip{background:var(--actbg);border-left:4px solid var(--act);border-radius:10px;padding:10px 14px;margin:8px 0 0;font-size:14.5px;color:#5b4a1f}
+.cp,.pr{margin-top:8px;min-height:44px;padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px Onest,system-ui,sans-serif;cursor:pointer}
+.cp:hover,.pr:hover{background:#f4f7ff}.cp.ok{background:var(--okbg);border-color:#bfe6cd}
+ul,ol{padding-left:20px;margin:0 0 10px}li{margin-bottom:6px}
+.chk{list-style:none;padding:0}.chk li{position:relative;padding-left:26px}
+.chk li:before{content:"";position:absolute;left:2px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--okbg);border:2px solid var(--ok)}
+.slide{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-bottom:14px;break-inside:avoid;page-break-inside:avoid}
+.slide.hero{background:linear-gradient(135deg,#eaf1ff,#f2fbf5);border-color:#cfdcff;padding:28px 20px}
+.tag{display:inline-block;padding:4px 12px;border-radius:99px;background:#fff;border:1px solid #cfdcff;color:var(--accd);font-size:13px;font-weight:700}
+.big{font-size:clamp(30px,8.5vw,46px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:12px 0 10px;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.st{background:var(--bg);border-radius:14px;padding:12px 10px;text-align:center}
+.st b{display:block;font-size:clamp(20px,6vw,28px);font-weight:800;letter-spacing:-.01em}
+.st span{font-size:13px;color:var(--mut)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 44px;margin:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--accd);font-weight:800;display:grid;place-items:center;font-size:14px}
+.calc{width:100%;border-collapse:collapse;font-size:15px}
+.calc td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.calc td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.calc tr.hl td{color:var(--accd);font-size:16.5px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover{background:#f4f7ff}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn.pri:hover{background:var(--accd)}
+.mat{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.mat:hover{border-color:#cfdcff;background:#fbfcff}
+.mat .n{font-size:13px;font-weight:700;color:var(--accd);text-transform:uppercase;letter-spacing:.05em}
+.mat h3{font-size:19px;margin:4px 0 6px}.mat p{margin:0 0 10px;color:#454d62}
+.mat .go{font-weight:600;color:var(--accd)}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600}
+a:focus-visible,button:focus-visible{outline:3px solid #9bb8ff;outline-offset:2px}
+@media(max-width:400px){.doc-bar__brand{font-size:15px}.doc-bar__actions a{padding:8px 11px;font-size:14px}}
+@media print{body{background:#fff}.top,.pr,.back,.noprint{display:none!important}.slide{border-color:#ccc}}
+.n2{font-size:12.5px;font-weight:700;color:var(--accd);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.tx p{margin:0 0 8px;color:#2c3448}
+.seg{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:14px}
+.seg .lbl{display:inline-block;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:8px}
+.l1{background:#eaf1ff;color:var(--accd)}.l2{background:#fff6e0;color:#a15c00}.l3{background:#f3ecff;color:#6b3fc4}
+.seg dl{margin:10px 0 0}.seg dt{font-weight:700;font-size:14px;color:var(--mut);margin-top:10px}.seg dd{margin:2px 0 0;color:#2c3448}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 4px}
+.flow span{background:var(--bg);border-radius:10px;padding:6px 10px;font-size:14px;font-weight:600}
+.flow b{color:var(--mut);font-weight:400}
+.day{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.day .d{background:var(--soft);color:var(--accd);border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px;text-align:center;line-height:1.1;padding:8px 2px;align-self:start}
+.day ul{margin:0}.day p{margin:0 0 6px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+.q legend{font-weight:700;font-size:16.5px;padding:0;margin-bottom:10px;line-height:1.35}
+.q fieldset{border:0;margin:0;padding:0;min-width:0}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;background:#fff;line-height:1.4}
+.opt:hover{background:#f7f9ff}.opt input{margin:3px 0 0;flex:none;width:18px;height:18px;accent-color:var(--acc)}
+.opt:has(input:checked){border-color:var(--acc);background:#f2f6ff}
+.go-btn{width:100%;min-height:52px;border:0;border-radius:14px;background:var(--acc);color:#fff;font:700 17px Onest,system-ui,sans-serif;cursor:pointer;margin-top:6px}
+.go-btn:hover{background:var(--accd)}.go-btn[disabled]{opacity:.5;cursor:default}
+.res{display:none;background:linear-gradient(135deg,#eaf1ff,#f2fbf5);border:1px solid #cfdcff;border-radius:20px;padding:22px 18px;margin-top:16px}
+.res.on{display:block}.res h2{margin:6px 0 10px;font-size:24px}.res p{color:#2c3448;margin:0 0 10px}
+.meter{height:10px;background:#fff;border-radius:99px;overflow:hidden;margin:8px 0 14px;border:1px solid #dfe6f5}.meter i{display:block;height:100%;background:linear-gradient(90deg,#6c9bff,var(--acc));border-radius:99px;width:0;transition:width .6s}
+.cnt{position:sticky;bottom:10px;z-index:4;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:600;font-size:14.5px;margin:10px 0;box-shadow:0 6px 20px rgba(29,35,48,.08)}
+.hero2{background:linear-gradient(135deg,#eaf1ff,#f2fbf5);border:1px solid #cfdcff;border-radius:22px;padding:22px 18px;margin:6px 0 18px}
+.hero2 .big2{font-size:clamp(22px,6vw,28px);font-weight:800;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.hero2 p{margin:0 0 10px;color:#2c3448}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.grid2{grid-template-columns:1fr}}
+.frm{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:0 0 8px}.frm b{display:block;font-size:12.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.small{font-size:14px;color:var(--mut)}
+</style></head><body>
+<header class="top"><div class="doc-bar"><div class="doc-bar__brand">Александр Терентиус · NOSTOS</div><div class="doc-bar__actions"><a href="https://aterentius.ru/rasstavanie/" target="_blank" rel="noopener">О методе</a></div></div></header>
+<main class="wrap">
+<div class="kick">Тест · 10 вопросов · 2 минуты</div><h1>Стоит ли возвращать отношения?</h1><p class="lead">Честный тест без гаданий. Он не скажет, вернётся ли он. Он покажет, откуда у вас желание вернуть: из спокойного выбора или из боли, которая просит, чтобы её выключили.</p>
+<form id="qf" novalidate><div class="q"><fieldset><legend>1. Как часто вы думаете о нём в течение дня?</legend><label class="opt"><input type="radio" name="q0" value="0"><span>Иногда, мысль приходит и уходит</span></label><label class="opt"><input type="radio" name="q0" value="1"><span>Несколько раз в день, особенно вечером</span></label><label class="opt"><input type="radio" name="q0" value="2"><span>Почти постоянно, первая мысль утром и последняя вечером</span></label></fieldset></div><div class="q"><fieldset><legend>2. Представьте: он пишет завтра «давай попробуем снова». Что вы чувствуете первым?</legend><label class="opt"><input type="radio" name="q1" value="0"><span>Интерес и спокойное «давай обсудим, что будет иначе»</span></label><label class="opt"><input type="radio" name="q1" value="1"><span>Облегчение, будто наконец можно выдохнуть</span></label><label class="opt"><input type="radio" name="q1" value="2"><span>Радость и сразу страх, что он снова уйдёт</span></label></fieldset></div><div class="q"><fieldset><legend>3. Что должно быть иначе, если вы снова будете вместе?</legend><label class="opt"><input type="radio" name="q2" value="0"><span>Могу назвать конкретно, что и кто меняет</span></label><label class="opt"><input type="radio" name="q2" value="1"><span>Надеюсь, что он многое понял</span></label><label class="opt"><input type="radio" name="q2" value="2"><span>Не знаю. Просто хочу, чтобы он был рядом</span></label></fieldset></div><div class="q"><fieldset><legend>4. Вы заходите на его страницы, смотрите статусы, сторис?</legend><label class="opt"><input type="radio" name="q3" value="0"><span>Нет или очень редко</span></label><label class="opt"><input type="radio" name="q3" value="1"><span>Иногда, когда накрывает</span></label><label class="opt"><input type="radio" name="q3" value="2"><span>Регулярно, хотя каждый раз обещаю себе перестать</span></label></fieldset></div><div class="q"><fieldset><legend>5. Как вы объясняете себе, почему вы расстались?</legend><label class="opt"><input type="radio" name="q4" value="0"><span>Понимаю вклад обоих</span></label><label class="opt"><input type="radio" name="q4" value="1"><span>Виню в основном себя</span></label><label class="opt"><input type="radio" name="q4" value="2"><span>«Со мной что-то не так», «меня не выбирают»</span></label></fieldset></div><div class="q"><fieldset><legend>6. Если он не вернётся никогда, то...</legend><label class="opt"><input type="radio" name="q5" value="0"><span>Будет грустно, но жизнь продолжится</span></label><label class="opt"><input type="radio" name="q5" value="1"><span>Сложно это представить</span></label><label class="opt"><input type="radio" name="q5" value="2"><span>Кажется, что больше никого и не будет</span></label></fieldset></div><div class="q"><fieldset><legend>7. Сколько прошло с расставания?</legend><label class="opt"><input type="radio" name="q6" value="0"><span>Несколько недель</span></label><label class="opt"><input type="radio" name="q6" value="1"><span>Несколько месяцев</span></label><label class="opt"><input type="radio" name="q6" value="2"><span>Больше года, а легче не стало</span></label></fieldset></div><div class="q"><fieldset><legend>8. Когда вы хотите вернуть отношения, чего хотите больше?</legend><label class="opt"><input type="radio" name="q7" value="0"><span>Именно его, с его характером и привычками</span></label><label class="opt"><input type="radio" name="q7" value="1"><span>Трудно разделить</span></label><label class="opt"><input type="radio" name="q7" value="2"><span>Чтобы перестало болеть и стало спокойно</span></label></fieldset></div><div class="q"><fieldset><legend>9. Было ли в отношениях то, из-за чего вы раньше сами думали уйти?</legend><label class="opt"><input type="radio" name="q8" value="0"><span>Нет, такого не было</span></label><label class="opt"><input type="radio" name="q8" value="1"><span>Было, но терпимо</span></label><label class="opt"><input type="radio" name="q8" value="2"><span>Было, и оно повторялось</span></label></fieldset></div><div class="q"><fieldset><legend>10. Вы сравниваете новых людей с ним?</legend><label class="opt"><input type="radio" name="q9" value="0"><span>Нет, или пока не знакомлюсь и не хочу</span></label><label class="opt"><input type="radio" name="q9" value="1"><span>Иногда ловлю себя на этом</span></label><label class="opt"><input type="radio" name="q9" value="2"><span>Постоянно, и рядом с другими ничего не чувствую</span></label></fieldset></div><div class="cnt" id="cnt">Отвечено: 0 из 10</div><button type="submit" class="go-btn" id="gb" disabled>Показать результат</button></form><div class="res" id="r0" data-a="0" data-b="6" tabindex="-1"><div class="n2">Ваш результат: <span class="sc"></span></div><div class="meter"><i></i></div><h2>Похоже, вы думаете о возвращении спокойно</h2><p>Ваши ответы больше про выбор, чем про боль. Это хорошая позиция для любого решения: вернуться, поговорить или закрыть историю.</p><p>Если какие-то вопросы всё же откликнулись, в боте есть короткий гайд «Когда накрыло: 5 приёмов» на моменты, когда эмоции сильнее головы.</p><div class="btns"><a class="btn pri" href="https://t.me/ATerentiusBot" target="_blank" rel="noopener">Продолжить в боте<span aria-hidden="true">↗</span></a><a class="btn" href="https://t.me/A_Terentius" target="_blank" rel="noopener">Записаться на бесплатную диагностику<span aria-hidden="true">↗</span></a></div><p class="small" style="margin-top:12px">Результат теста не диагноз. Это повод спокойно посмотреть на ситуацию.</p></div><div class="res" id="r1" data-a="7" data-b="13" tabindex="-1"><div class="n2">Ваш результат: <span class="sc"></span></div><div class="meter"><i></i></div><h2>Решение сейчас принимает не голова, а то, что болит</h2><p>Часть ответов про него, часть про боль. Когда тянет вернуться, а внутри звучит «я не нужна» или «больше никого не будет», трудно понять, чего вы хотите на самом деле: его или чтобы прекратилось.</p><p>Мы работаем не с ним и не с отношениями, а с этой болью. Когда она уходит, вопрос «возвращать или нет» решается спокойно, и решаете его вы.</p><p>Начать можно с бесплатной диагностики: 40 минут онлайн, ни к чему не обязывает.</p><div class="btns"><a class="btn pri" href="https://t.me/ATerentiusBot" target="_blank" rel="noopener">Продолжить в боте<span aria-hidden="true">↗</span></a><a class="btn" href="https://t.me/A_Terentius" target="_blank" rel="noopener">Записаться на бесплатную диагностику<span aria-hidden="true">↗</span></a></div><p class="small" style="margin-top:12px">Результат теста не диагноз. Это повод спокойно посмотреть на ситуацию.</p></div><div class="res" id="r2" data-a="14" data-b="20" tabindex="-1"><div class="n2">Ваш результат: <span class="sc"></span></div><div class="meter"><i></i></div><h2>Сейчас главный вопрос не «вернуть или нет», а «как перестать жить в его голове»</h2><p>По ответам похоже, что отношения закончились, а внутри они продолжаются: мысли, проверка страниц, сравнения, страх, что больше никого не будет. Это не слабость и не характер. Обычно так работает убеждение, которое прицепилось к расставанию.</p><p>Вернуть другого человека не обещает никто честный. А убрать боль, которая держит, можно: на первой встрече вы сами ставите цифру по шкале от 0 до 10, до и после.</p><p>Первый шаг: бесплатная диагностика, 40 минут онлайн.</p><div class="btns"><a class="btn pri" href="https://t.me/ATerentiusBot" target="_blank" rel="noopener">Продолжить в боте<span aria-hidden="true">↗</span></a><a class="btn" href="https://t.me/A_Terentius" target="_blank" rel="noopener">Записаться на бесплатную диагностику<span aria-hidden="true">↗</span></a></div><p class="small" style="margin-top:12px">Результат теста не диагноз. Это повод спокойно посмотреть на ситуацию.</p></div><p class="small" style="margin-top:22px">Ответы никуда не отправляются и не сохраняются: результат считается прямо на вашем телефоне. Материал не является медицинской или психиатрической помощью.</p>
+
+</main>
+<script>(function(){var f=document.getElementById('qf'),gb=document.getElementById('gb'),cnt=document.getElementById('cnt'),MODE='radio',N=10,MX=20;
+function st(){if(MODE==='radio'){var n=0;for(var i=0;i<N;i++){if(f.querySelector('input[name=q'+i+']:checked'))n++}cnt.textContent='Отвечено: '+n+' из '+N;gb.disabled=n<N;return n}else{var c=f.querySelectorAll('input:checked').length;cnt.textContent='Отмечено: '+c+' из '+N;return c}}
+f.addEventListener('change',st);
+f.addEventListener('submit',function(ev){ev.preventDefault();var s=0;if(MODE==='radio'){f.querySelectorAll('input:checked').forEach(function(x){s+=+x.value})}else{s=f.querySelectorAll('input:checked').length}
+var rs=document.querySelectorAll('.res');rs.forEach(function(r){r.classList.remove('on')});
+rs.forEach(function(r){if(s>=+r.dataset.a&&s<=+r.dataset.b){r.classList.add('on');r.querySelector('.sc').textContent=s+' из '+MX;var m=r.querySelector('.meter i');setTimeout(function(){m.style.width=Math.max(6,Math.round(s/MX*100))+'%'},60);r.focus();r.scrollIntoView({behavior:'smooth',block:'start'})}})});st()})();</script>
+</body></html>
