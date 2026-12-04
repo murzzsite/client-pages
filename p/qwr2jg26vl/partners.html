@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Сообщения партнёрам: Паркев и партнёры</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2330;--mut:#6b7385;--line:#e6e2d8;--acc:#2f6bff;--accd:#1f4fd1;--ok:#17a34a;--okbg:#e8f7ee;--act:#f59e0b;--actbg:#fff6e0;--soft:#eaf1ff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Onest,system-ui,sans-serif;overflow-x:hidden}
+.top{position:sticky;top:0;z-index:5;background:rgba(246,244,239,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.doc-bar{max-width:680px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px}
+.doc-bar__brand{font-weight:800;font-size:16px;letter-spacing:-.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.doc-bar__actions{display:flex;gap:8px;flex:none}
+.doc-bar__actions a{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px}
+.doc-bar__actions a:hover{background:#f4f7ff}
+.wrap{max-width:680px;margin:0 auto;padding:26px 16px 48px}
+.kick{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(26px,7vw,38px);line-height:1.12;margin:8px 0 14px;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+.lead{color:#39425a;margin:0 0 10px}
+h2{font-size:21px;margin:34px 0 12px;font-weight:700;line-height:1.25}
+h3{font-size:17px;margin:0 0 8px;font-weight:700}
+p,li,.tx{overflow-wrap:anywhere}
+.blk p{margin:0 0 10px;color:#39425a}.note{color:var(--mut);font-size:14.5px}
+a{color:var(--accd)}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+.toc a{font-size:13.5px;padding:6px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.it{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.it>p:last-child{margin-bottom:0}
+.ln{border-radius:14px;padding:10px 14px;margin:0 0 8px}
+.ln.th{background:#f0ede4;margin-right:12%}
+.ln.me{background:var(--soft);margin-left:6%}
+.who{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+.me .who{color:var(--accd)}
+.tip{background:var(--actbg);border-left:4px solid var(--act);border-radius:10px;padding:10px 14px;margin:8px 0 0;font-size:14.5px;color:#5b4a1f}
+.cp,.pr{margin-top:8px;min-height:44px;padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px Onest,system-ui,sans-serif;cursor:pointer}
+.cp:hover,.pr:hover{background:#f4f7ff}.cp.ok{background:var(--okbg);border-color:#bfe6cd}
+ul,ol{padding-left:20px;margin:0 0 10px}li{margin-bottom:6px}
+.chk{list-style:none;padding:0}.chk li{position:relative;padding-left:26px}
+.chk li:before{content:"";position:absolute;left:2px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--okbg);border:2px solid var(--ok)}
+.slide{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-bottom:14px;break-inside:avoid;page-break-inside:avoid}
+.slide.hero{background:linear-gradient(135deg,#eaf1ff,#f2fbf5);border-color:#cfdcff;padding:28px 20px}
+.tag{display:inline-block;padding:4px 12px;border-radius:99px;background:#fff;border:1px solid #cfdcff;color:var(--accd);font-size:13px;font-weight:700}
+.big{font-size:clamp(30px,8.5vw,46px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:12px 0 10px;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.st{background:var(--bg);border-radius:14px;padding:12px 10px;text-align:center}
+.st b{display:block;font-size:clamp(20px,6vw,28px);font-weight:800;letter-spacing:-.01em}
+.st span{font-size:13px;color:var(--mut)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 12px 44px;margin:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--accd);font-weight:800;display:grid;place-items:center;font-size:14px}
+.calc{width:100%;border-collapse:collapse;font-size:15px}
+.calc td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.calc td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.calc tr.hl td{color:var(--accd);font-size:16.5px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover{background:#f4f7ff}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn.pri:hover{background:var(--accd)}
+.mat{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.mat:hover{border-color:#cfdcff;background:#fbfcff}
+.mat .n{font-size:13px;font-weight:700;color:var(--accd);text-transform:uppercase;letter-spacing:.05em}
+.mat h3{font-size:19px;margin:4px 0 6px}.mat p{margin:0 0 10px;color:#454d62}
+.mat .go{font-weight:600;color:var(--accd)}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600}
+a:focus-visible,button:focus-visible{outline:3px solid #9bb8ff;outline-offset:2px}
+@media(max-width:400px){.doc-bar__brand{font-size:15px}.doc-bar__actions a{padding:8px 11px;font-size:14px}}
+@media print{body{background:#fff}.top,.pr,.back,.noprint{display:none!important}.slide{border-color:#ccc}}
+
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tbl td,.tbl th{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.tbl th{background:#f0ede4;font-size:13px;color:var(--mut);font-weight:700}
+.tbl td:first-child{white-space:nowrap;font-weight:700;color:var(--accd)}
+.tx{white-space:pre-line;background:#fbfaf7;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0 0;font-size:15px;color:#2a3142}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.day .dn{font-size:13px;font-weight:700;color:var(--accd);text-transform:uppercase;letter-spacing:.05em}
+.day h3{margin:2px 0 6px}
+.meta{font-size:13.5px;color:var(--mut);margin:0 0 6px}
+.first{background:linear-gradient(135deg,#eaf1ff,#f2fbf5);border:1px solid #cfdcff;border-radius:20px;padding:18px;margin:16px 0}
+.first b{display:block;font-size:13px;color:var(--accd);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:6px}
+</style></head><body>
+<header class="top"><div class="doc-bar"><div class="doc-bar__brand">Паркев и партнёры</div><div class="doc-bar__actions"><a href="https://murzzsite.github.io/client-pages/p/qwr2jg26vl/growth.html">Пакет роста</a><a href="https://murzzsite.github.io/client-pages/p/qwr2jg26vl/">Проект</a></div></div></header>
+<main class="wrap">
+<div class="kick">Паркев и партнёры · пакет роста</div><h1>10 сообщений партнёрам</h1><p class="lead">Бухгалтеры, риелторы, юристы других направлений, кредитные брокеры: к ним приходят люди с долгами раньше, чем к вам. Здесь готовые первые сообщения и ответы на сомнения.</p>
+<div class="first"><b>Как пользоваться</b>Выберите 10 человек из своих контактов или найдите в местных чатах и на картах, отправляйте по 2-3 сообщения в день. Одна личная деталь в начале («видел ваш пост про...») делает сообщение теплее.</div>
+<section><h2>10 сообщений для партнёров</h2>
+<div class="it"><h3>1. Бухгалтеру</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. К вам наверняка обращаются предприниматели, которые закрыли ИП, а долги по налогам и взносам остались. Мы работаем с такими долгами. Предлагаю взаимные рекомендации: мы направляем к вам клиентов, которым нужен бухгалтер, вы к нам тех, у кого долги. Первичная консультация для них бесплатная. Удобно обсудить?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. К вам наверняка обращаются предприниматели, которые закрыли ИП, а долги по налогам и взносам остались. Мы работаем с такими долгами. Предлагаю взаимные рекомендации: мы направляем к вам клиентов, которым нужен бухгалтер, вы к нам тех, у кого долги. Первичная консультация для них бесплатная. Удобно обсудить?">Копировать</button></div>
+<div class="it"><h3>2. Риелтору</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Бывает, что сделка срывается из-за долгов и арестов у продавца или покупателя. В таких случаях можем бесплатно проконсультировать человека и подсказать, что делать. А если нашим клиентам понадобится риелтор, будем рекомендовать вас. Интересно?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Бывает, что сделка срывается из-за долгов и арестов у продавца или покупателя. В таких случаях можем бесплатно проконсультировать человека и подсказать, что делать. А если нашим клиентам понадобится риелтор, будем рекомендовать вас. Интересно?">Копировать</button></div>
+<div class="it"><h3>3. Юристу другого профиля</h3><div class="tx">Здравствуйте, коллега! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Если к вам приходят люди с долгами, а банкротство не ваш профиль, можем взять их на себя, первичная консультация бесплатная. И наоборот: если к нам обратятся с вопросами не по банкротству, будем направлять их к вам. Давайте обменяемся контактами?</div><button type="button" class="cp" data-t="Здравствуйте, коллега! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Если к вам приходят люди с долгами, а банкротство не ваш профиль, можем взять их на себя, первичная консультация бесплатная. И наоборот: если к нам обратятся с вопросами не по банкротству, будем направлять их к вам. Давайте обменяемся контактами?">Копировать</button></div>
+<div class="it"><h3>4. Кредитному брокеру</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Вам наверняка приходят люди, которым уже не одобряют кредиты из-за просрочек. Им часто нужен не новый кредит, а разбор долгов. Если направите таких к нам, проконсультируем бесплатно. А тех, кому нам нечем помочь, но нужен кредит, будем направлять к вам. Обсудим?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Вам наверняка приходят люди, которым уже не одобряют кредиты из-за просрочек. Им часто нужен не новый кредит, а разбор долгов. Если направите таких к нам, проконсультируем бесплатно. А тех, кому нам нечем помочь, но нужен кредит, будем направлять к вам. Обсудим?">Копировать</button></div>
+<div class="it"><h3>5. Налоговому консультанту</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Отдельно работаем с налоговой задолженностью по закрытым ИП. Если у вас бывают клиенты, у которых долги уже не решаются переговорами с налоговой, можем подключиться, первичная консультация бесплатная. Готовы рекомендовать вас в ответ. Удобно созвониться?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Отдельно работаем с налоговой задолженностью по закрытым ИП. Если у вас бывают клиенты, у которых долги уже не решаются переговорами с налоговой, можем подключиться, первичная консультация бесплатная. Готовы рекомендовать вас в ответ. Удобно созвониться?">Копировать</button></div>
+<div class="it"><h3>6. Психологу</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Знаем, что долги часто становятся причиной тяжёлого состояния, с которым приходят к психологу. Если клиенту нужен юридический разбор долгов, можем бесплатно проконсультировать. А нашим клиентам иногда нужна поддержка, и мы можем рекомендовать вас. Интересно?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Знаем, что долги часто становятся причиной тяжёлого состояния, с которым приходят к психологу. Если клиенту нужен юридический разбор долгов, можем бесплатно проконсультировать. А нашим клиентам иногда нужна поддержка, и мы можем рекомендовать вас. Интересно?">Копировать</button></div>
+<div class="it"><h3>7. Администратору районного чата или паблика</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Хотим предложить полезный материал для вашего чата: короткий пост о том, как законно защититься от коллекторов, без рекламы «спишем всё». Можно опубликовать у вас? Если у вас есть условия размещения, расскажите.</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. Хотим предложить полезный материал для вашего чата: короткий пост о том, как законно защититься от коллекторов, без рекламы «спишем всё». Можно опубликовать у вас? Если у вас есть условия размещения, расскажите.">Копировать</button></div>
+<div class="it"><h3>8. Председателю ТСЖ или управляющему дома</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. У многих жильцов копятся долги, в том числе по коммунальным платежам. Можем бесплатно проконсультировать тех, кто запутался в кредитах и не знает, что делать. Можно разместить наше короткое объявление в чате дома или на стенде?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. У многих жильцов копятся долги, в том числе по коммунальным платежам. Можем бесплатно проконсультировать тех, кто запутался в кредитах и не знает, что делать. Можно разместить наше короткое объявление в чате дома или на стенде?">Копировать</button></div>
+<div class="it"><h3>9. Автоюристу или автосалону</h3><div class="tx">Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. К вам приходят люди, у которых автокредит стал неподъёмным или машину грозят забрать. Если направите их к нам, проконсультируем бесплатно и честно скажем, какие есть варианты. Готовы рекомендовать вас нашим клиентам в ответ. Обсудим?</div><button type="button" class="cp" data-t="Здравствуйте! Меня зовут Паркев, компания «Паркев и партнёры», занимаемся банкротством физических лиц дистанционно по всей России. К вам приходят люди, у которых автокредит стал неподъёмным или машину грозят забрать. Если направите их к нам, проконсультируем бесплатно и честно скажем, какие есть варианты. Готовы рекомендовать вас нашим клиентам в ответ. Обсудим?">Копировать</button></div>
+<div class="it"><h3>10. Бывшему клиенту или знакомому</h3><div class="tx">Здравствуйте! Это Паркев, «Паркев и партнёры». Если среди ваших знакомых есть человек, которого замучили долги или коллекторы, перешлите ему, пожалуйста, ссылку на наш бесплатный гайд: https://t.me/Twangste_bot . Там же можно записаться на бесплатную консультацию. Спасибо!</div><button type="button" class="cp" data-t="Здравствуйте! Это Паркев, «Паркев и партнёры». Если среди ваших знакомых есть человек, которого замучили долги или коллекторы, перешлите ему, пожалуйста, ссылку на наш бесплатный гайд: https://t.me/Twangste_bot . Там же можно записаться на бесплатную консультацию. Спасибо!">Копировать</button></div></section>
+<section><h2>Если партнёр сомневается</h2>
+<div class="it"><div class="ln th"><div class="who">Партнёр</div>«А что мне с этого?»</div><div class="tx">Взаимные рекомендации: если к нам придут люди, которым нужен ваш профиль, будем направлять их к вам. Если вам удобнее другой формат, предложите, обсудим.</div><button type="button" class="cp" data-t="Взаимные рекомендации: если к нам придут люди, которым нужен ваш профиль, будем направлять их к вам. Если вам удобнее другой формат, предложите, обсудим.">Копировать</button></div>
+<div class="it"><div class="ln th"><div class="who">Партнёр</div>«У меня нет таких клиентов»</div><div class="tx">Понимаю. Тогда просто сохраните контакт: если кто-то спросит про долги или коллекторов, будет кого порекомендовать. Ссылка на наш бесплатный гайд: https://t.me/Twangste_bot</div><button type="button" class="cp" data-t="Понимаю. Тогда просто сохраните контакт: если кто-то спросит про долги или коллекторов, будет кого порекомендовать. Ссылка на наш бесплатный гайд: https://t.me/Twangste_bot">Копировать</button></div>
+<div class="it"><div class="ln th"><div class="who">Партнёр</div>«Вы же списываете долги, это развод»</div><div class="tx">Понимаю осторожность. Мы ничего не обещаем до разбора документов: итог процедуры решает суд. Первичная консультация бесплатная, а все условия прописываем в договоре.</div><button type="button" class="cp" data-t="Понимаю осторожность. Мы ничего не обещаем до разбора документов: итог процедуры решает суд. Первичная консультация бесплатная, а все условия прописываем в договоре.">Копировать</button></div>
+<p class="tip">Если в переписке нужно объяснить, что входит в работу, отправьте ссылку на <a href="https://murzzsite.github.io/client-pages/p/qwr2jg26vl/presentation.html">презентацию</a>.</p></section>
+<a class="back" href="https://murzzsite.github.io/client-pages/p/qwr2jg26vl/growth.html">Вернуться к пакету роста</a>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var t=b.getAttribute('data-t');function ok(){b.textContent='Скопировано';b.classList.add('ok');setTimeout(function(){b.textContent='Копировать';b.classList.remove('ok')},1800)}try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(x){}});</script>
+</body></html>
