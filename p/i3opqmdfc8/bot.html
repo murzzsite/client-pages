@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Бот под ремонт окон - Альянс Мастеров</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>:root{--bg:#f5f7fa;--card:#fff;--alt:#eaeff5;--ink:#18212f;--mut:#566275;--acc:#1f5fbf;--accd:#174a96;--soft:#e3ecfa;--line:#dde3ec;--h:'Manrope',sans-serif;--b:'Inter',sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--b);overflow-x:hidden}
+a{color:var(--acc)}
+.w{max-width:880px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:10;background:rgba(245,247,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{text-decoration:none;color:var(--ink);font:800 17px var(--h)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;border-radius:12px;font:600 15px var(--b);text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;max-width:100%;text-align:center}
+.btn--p{background:var(--acc);border-color:var(--acc);color:#fff}.btn--p:hover{background:var(--accd)}
+.hero{padding-top:40px;padding-bottom:20px}.tag{display:inline-block;padding:6px 12px;border-radius:99px;background:var(--soft);color:var(--accd);font-size:13px;font-weight:600}
+h1{font:800 clamp(28px,6.4vw,44px)/1.1 var(--h);margin:14px 0 14px;letter-spacing:-.02em;overflow-wrap:anywhere}
+h1 em,h2 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--mut);max-width:700px;margin:0 0 10px;font-size:17px}
+h2{font:800 clamp(22px,4.8vw,28px)/1.2 var(--h);margin:44px 0 14px;letter-spacing:-.01em}
+h3{font:700 17px/1.35 var(--b);margin:0 0 8px}
+.sec{padding-bottom:64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px;overflow-wrap:anywhere}
+.card p{margin:0 0 10px}.card p:last-child{margin-bottom:0}.card ul,.card ol{margin:0 0 10px;padding-left:20px}.card li{margin-bottom:6px}
+.k{display:inline-block;font:700 12.5px var(--b);letter-spacing:.05em;text-transform:uppercase;color:var(--accd);margin-bottom:6px}
+.note{color:var(--mut);font-size:14.5px}
+.tx{background:var(--alt);border-radius:12px;padding:14px 16px;white-space:normal;margin:8px 0 0}
+.cp{margin-top:10px;min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px var(--b);cursor:pointer}
+.cp:hover{background:#f4f7ff}.cp.ok{background:#e8f7ee;border-color:#bfe6cd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut);font-size:14px;margin-bottom:6px}
+.meta b{color:var(--ink)}
+.day{display:grid;grid-template-columns:64px 1fr;gap:14px}
+.dn{font:800 26px/1 var(--h);color:var(--acc)}.dn small{display:block;font:600 12px var(--b);color:var(--mut);margin-top:4px}
+.cta{background:var(--acc);color:#fff;border-radius:20px;padding:26px 22px;margin-top:36px}.cta h2{color:#fff;margin:0 0 8px}.cta p{margin:0 0 16px;opacity:.92}.cta .btn{background:#fff;color:var(--accd);border-color:#fff;margin:0 8px 8px 0}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.nav a{font-size:14px;padding:6px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.pr{display:grid;grid-template-columns:1fr auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.pr:last-child{border-bottom:0}.pr b{color:var(--acc);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-size:14px}
+a:focus-visible,.btn:focus-visible,.cp:focus-visible{outline:3px solid #9bb8ff;outline-offset:2px}
+@media(max-width:420px){.day{grid-template-columns:1fr;gap:4px}.pr{grid-template-columns:1fr}.pr b{white-space:normal}}
+@media print{.top,.cp,.cta .btn{display:none}body{background:#fff}}</style></head><body>
+<header class="top"><div class="w bar"><a class="brand" href="rost.html">Альянс Мастеров</a><a class="btn" href="rost.html">Весь пакет роста</a></div></header>
+<main><div class="w hero"><span class="tag">Чат-бот</span><h1>Бот <em>@Alma24infoBOT</em> под заявки на ремонт окон</h1><p>Новое описание, меню и сценарий: человек получает полезный чек-лист, за минуту узнаёт ориентир цены и оставляет заявку на бесплатный выезд мастера.</p></div>
+<div class="w sec">
+<div class="card"><span class="k">Зачем менять</span><p>Сейчас в описании бота на первом месте остекление и отделка. Человек, у которого дует из окна, ищет именно ремонт: регулировку, уплотнитель, фурнитуру и бесплатный выезд. Ниже готовые тексты, которые разворачивают бота под ремонт и ведут к заявке на выезд мастера.</p><p class="note">Бот: <a href="https://t.me/Alma24infoBOT" target="_blank" rel="noopener">@Alma24infoBOT</a>. Описание и меню меняются в @BotFather (команды /setname, /setabouttext, /setdescription, /setcommands). Сценарий шагов обновим мы: достаточно написать в рабочий чат «бот под ремонт, да» или прислать правки к текстам.</p></div>
+
+<h2>Тексты для <em>@BotFather</em></h2>
+<div class="card"><span class="k">Имя бота · /setname</span><div class="tx">Альянс Мастеров: ремонт окон</div><button type="button" class="cp" data-t="Альянс Мастеров: ремонт окон">Копировать</button></div>
+<div class="card"><span class="k">Короткое описание · /setabouttext (112 из 120 знаков)</span><div class="tx">Ремонт окон в Москве и МО: регулировка, уплотнитель, фурнитура. Выезд бесплатно. Чек-лист «Окно дует?» в подарок</div><button type="button" class="cp" data-t="Ремонт окон в Москве и МО: регулировка, уплотнитель, фурнитура. Выезд бесплатно. Чек-лист «Окно дует?» в подарок">Копировать</button></div>
+<div class="card"><span class="k">Описание перед запуском · /setdescription (410 из 512 знаков)</span><div class="tx">Окно дует, туго закрывается или потеет? Здесь можно:<br>- бесплатно получить чек-лист «Окно дует? 6 проверок за 10 минут»;<br>- узнать ориентир цены на ремонт за минуту;<br>- вызвать мастера «Альянс Мастеров»: выезд и диагностика бесплатно при заказе ремонта.<br><br>Регулировка створки от 700 ₽, замена уплотнителя от 250 ₽/пог. м, фурнитура от 450 ₽. Москва и Московская область, ежедневно 9:00-19:00.<br><br>Нажмите «Запустить».</div><button type="button" class="cp" data-t="Окно дует, туго закрывается или потеет? Здесь можно:
+- бесплатно получить чек-лист «Окно дует? 6 проверок за 10 минут»;
+- узнать ориентир цены на ремонт за минуту;
+- вызвать мастера «Альянс Мастеров»: выезд и диагностика бесплатно при заказе ремонта.
+
+Регулировка створки от 700 ₽, замена уплотнителя от 250 ₽/пог. м, фурнитура от 450 ₽. Москва и Московская область, ежедневно 9:00-19:00.
+
+Нажмите «Запустить».">Копировать</button></div>
+<div class="card"><span class="k">Меню команд · /setcommands</span><div class="tx">start - Начать и получить чек-лист<br>check - Чек-лист «Окно дует?»<br>price - Цены на ремонт окон<br>master - Вызвать мастера бесплатно</div><button type="button" class="cp" data-t="start - Начать и получить чек-лист
+check - Чек-лист «Окно дует?»
+price - Цены на ремонт окон
+master - Вызвать мастера бесплатно">Копировать</button></div>
+
+<h2>Сценарий: от «дует» до <em>заявки на выезд</em></h2>
+<div class="card"><h3>Шаг 1. Приветствие (после /start)</h3><div class="tx">Здравствуйте! Это «Альянс Мастеров», ремонт окон в Москве и области.<br><br>Если окно дует, туго закрывается или потеет, чаще всего его можно починить без замены, за один визит мастера.<br><br>Дарим чек-лист «Окно дует? 6 проверок за 10 минут»: с ним вы сами поймёте, в чём причина, и узнаете, сколько примерно стоит ремонт.</div><button type="button" class="cp" data-t="Здравствуйте! Это «Альянс Мастеров», ремонт окон в Москве и области.
+
+Если окно дует, туго закрывается или потеет, чаще всего его можно починить без замены, за один визит мастера.
+
+Дарим чек-лист «Окно дует? 6 проверок за 10 минут»: с ним вы сами поймёте, в чём причина, и узнаете, сколько примерно стоит ремонт.">Копировать</button><p class="note" style="margin-top:10px">Кнопки: [Получить чек-лист] [Сразу вызвать мастера]</p></div><div class="card"><h3>Шаг 2. Выдача чек-листа</h3><div class="tx">Держите чек-лист: https://guide-generator.leestygpt.workers.dev/g/alyans-remont-okon<br><br>Пройдитесь с ним по окнам, это займёт 10 минут. А чтобы сразу понять цену, ответьте на 3 вопроса ниже.</div><button type="button" class="cp" data-t="Держите чек-лист: https://guide-generator.leestygpt.workers.dev/g/alyans-remont-okon
+
+Пройдитесь с ним по окнам, это займёт 10 минут. А чтобы сразу понять цену, ответьте на 3 вопроса ниже.">Копировать</button><p class="note" style="margin-top:10px">Кнопка: [Узнать цену ремонта]. Вложение: PDF гайда</p></div><div class="card"><h3>Шаг 3. Вопрос 1 из 3</h3><div class="tx">Что происходит с окном?</div><button type="button" class="cp" data-t="Что происходит с окном?">Копировать</button><p class="note" style="margin-top:10px">Кнопки: [Дует] [Туго закрывается / задевает] [Сломалась ручка или фурнитура] [Потеет / треснул стеклопакет] [Промерзают откосы, плесень] [Другое]</p></div><div class="card"><h3>Шаг 4. Вопрос 2 из 3</h3><div class="tx">Какие у вас окна?</div><button type="button" class="cp" data-t="Какие у вас окна?">Копировать</button><p class="note" style="margin-top:10px">Кнопки: [Пластиковые] [Деревянные евроокна] [Алюминий / балкон] [Не знаю]</p></div><div class="card"><h3>Шаг 5. Вопрос 3 из 3</h3><div class="tx">Сколько створок нужно посмотреть?</div><button type="button" class="cp" data-t="Сколько створок нужно посмотреть?">Копировать</button><p class="note" style="margin-top:10px">Кнопки: [1-2] [3-5] [6 и больше] [Офис / подъезд]</p></div><div class="card"><h3>Шаг 6. Ориентир цены (текст по ответу на вопрос 1)</h3><div class="tx">Дует: чаще всего помогает регулировка прижима (от 700 ₽ за створку) и замена уплотнителя (от 250 ₽ за погонный метр с материалом).<br>Туго закрывается / задевает: регулировка геометрии створки, от 700 ₽ за створку. Если створка сильно просела, сложная регулировка со съёмом стеклопакета от 1 500 ₽.<br>Ручка или фурнитура: регулировка и замена фурнитуры от 450 ₽ за створку.<br>Потеет между стёклами или трещина: замена стеклопакета от 2 000 ₽ за кв. м, раму менять не нужно.<br>Откосы и плесень: мастер посмотрит монтажный шов и откос на месте и назовёт цену.<br><br>Выезд и диагностика бесплатно при заказе ремонта. Точную цену мастер фиксирует в договоре до начала работ, гарантия до 5 лет. До 31 декабря можно забронировать скидку 10% на ремонт.</div><button type="button" class="cp" data-t="Дует: чаще всего помогает регулировка прижима (от 700 ₽ за створку) и замена уплотнителя (от 250 ₽ за погонный метр с материалом).
+Туго закрывается / задевает: регулировка геометрии створки, от 700 ₽ за створку. Если створка сильно просела, сложная регулировка со съёмом стеклопакета от 1 500 ₽.
+Ручка или фурнитура: регулировка и замена фурнитуры от 450 ₽ за створку.
+Потеет между стёклами или трещина: замена стеклопакета от 2 000 ₽ за кв. м, раму менять не нужно.
+Откосы и плесень: мастер посмотрит монтажный шов и откос на месте и назовёт цену.
+
+Выезд и диагностика бесплатно при заказе ремонта. Точную цену мастер фиксирует в договоре до начала работ, гарантия до 5 лет. До 31 декабря можно забронировать скидку 10% на ремонт.">Копировать</button><p class="note" style="margin-top:10px">Показывать только абзац под выбранную проблему + последний абзац. Кнопки: [Вызвать мастера бесплатно] [Позвонить]</p></div><div class="card"><h3>Шаг 7. Заявка</h3><div class="tx">Оставьте, пожалуйста, имя и телефон. Мастер перезвонит в рабочее время (ежедневно 9:00-19:00), уточнит детали и предложит время выезда.</div><button type="button" class="cp" data-t="Оставьте, пожалуйста, имя и телефон. Мастер перезвонит в рабочее время (ежедневно 9:00-19:00), уточнит детали и предложит время выезда.">Копировать</button><p class="note" style="margin-top:10px">Поля: имя, телефон (кнопка «Поделиться номером»), район или город области, удобное время. Заявку пересылать вам в Telegram</p></div><div class="card"><h3>Шаг 8. Спасибо</h3><div class="tx">Спасибо! Заявка принята, мастер свяжется с вами в ближайшее рабочее время.<br><br>Если удобнее позвонить самим: +7 495 17 54 002.<br>Пока ждёте: сфотографируйте проблемное место окна, так мастер сразу поймёт, что взять с собой.</div><button type="button" class="cp" data-t="Спасибо! Заявка принята, мастер свяжется с вами в ближайшее рабочее время.
+
+Если удобнее позвонить самим: +7 495 17 54 002.
+Пока ждёте: сфотографируйте проблемное место окна, так мастер сразу поймёт, что взять с собой.">Копировать</button></div>
+
+<h2>Дожимы для тех, кто <em>не оставил заявку</em></h2>
+<div class="card"><h3>Через 1 час, если не оставили заявку</h3><div class="tx">Успели проверить окна листом бумаги? Если лист выходит легко, створка не прижата, и тепло уходит именно там. Обычно это регулировка за один визит. Вызвать мастера бесплатно?</div><button type="button" class="cp" data-t="Успели проверить окна листом бумаги? Если лист выходит легко, створка не прижата, и тепло уходит именно там. Обычно это регулировка за один визит. Вызвать мастера бесплатно?">Копировать</button><p class="note" style="margin-top:10px">Кнопка: [Вызвать мастера]</p></div><div class="card"><h3>Через 1 день</h3><div class="tx">Частая история зимой: окно перевели в «зимний режим», а дуть не перестало. Значит, уплотнитель затвердел, и прижим уже не помогает. Замена уплотнителя от 250 ₽ за погонный метр, окно менять не нужно. Посчитать для ваших окон?</div><button type="button" class="cp" data-t="Частая история зимой: окно перевели в «зимний режим», а дуть не перестало. Значит, уплотнитель затвердел, и прижим уже не помогает. Замена уплотнителя от 250 ₽ за погонный метр, окно менять не нужно. Посчитать для ваших окон?">Копировать</button><p class="note" style="margin-top:10px">Кнопка: [Узнать цену]</p></div><div class="card"><h3>Через 3 дня</h3><div class="tx">Напоминаем: до 31 декабря можно забронировать скидку 10% на ремонт окон. Выезд мастера и диагностика бесплатно при заказе ремонта. Оставить заявку?</div><button type="button" class="cp" data-t="Напоминаем: до 31 декабря можно забронировать скидку 10% на ремонт окон. Выезд мастера и диагностика бесплатно при заказе ремонта. Оставить заявку?">Копировать</button><p class="note" style="margin-top:10px">Кнопка: [Вызвать мастера]</p></div>
+
+<div class="cta"><h2>Подарок в боте</h2><p>Гайд «Окно дует? 6 проверок за 10 минут» уже готов, его можно открыть и скачать в PDF.</p><a class="btn" href="https://guide-generator.leestygpt.workers.dev/g/alyans-remont-okon" target="_blank" rel="noopener">Открыть гайд</a><a class="btn" href="https://guide-generator.leestygpt.workers.dev/g/alyans-remont-okon.pdf" target="_blank" rel="noopener">Скачать PDF</a></div></div></main>
+<footer><div class="w">Альянс Мастеров · ремонт окон в Москве и Московской области · +7 495 17 54 002</div></footer><script>document.addEventListener('click',function(e){var b=e.target.closest('.cp');if(!b)return;var t=b.getAttribute('data-t');function ok(){b.textContent='Скопировано';b.classList.add('ok');setTimeout(function(){b.textContent='Копировать';b.classList.remove('ok')},1800)}try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(x){}});</script></body></html>
