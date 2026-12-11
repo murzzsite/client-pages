@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Копии заявок на почту</title>
+<style>
+body{margin:0;background:#f7f6f2;color:#1d211f;font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 18px 64px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}
+ol{padding-left:22px}li{margin:0 0 14px}
+pre{background:#fff;border:1px solid #dcd9d0;border-radius:10px;padding:14px;overflow:auto;font:13px/1.5 ui-monospace,Consolas,monospace}
+button{font:inherit;padding:11px 20px;border:0;border-radius:10px;background:#0e6e5c;color:#fff;cursor:pointer}
+a{color:#0e6e5c}
+</style></head><body><main>
+<h1>Заявки с сайта ещё и на почту</h1>
+<p>Нужно один раз, минут на пять, лучше с компьютера. Понадобится аккаунт Google (почта gmail). Заявки при этом продолжат приходить и в Telegram.</p>
+<ol>
+<li>Скопируйте код кнопкой ниже.</li>
+<li>Откройте <a href="https://script.google.com" target="_blank" rel="noopener">script.google.com</a> и нажмите «Новый проект».</li>
+<li>Удалите всё, что есть в окне, и вставьте код.</li>
+<li>В первой строке вместо <b>ваша_почта@yandex.ru</b> впишите почту, куда присылать заявки. Нажмите «Сохранить» (дискета).</li>
+<li>Вверху справа: «Начать развёртывание», «Новое развёртывание». Шестерёнка, тип «Веб-приложение».</li>
+<li>«Выполнять от имени»: Я. «У кого есть доступ»: Все. Нажмите «Развернуть».</li>
+<li>Разрешите доступ. Если Google напишет, что приложение не проверено: «Дополнительно», «Перейти в проект». Это ваш собственный код, он только отправляет письмо.</li>
+<li>Скопируйте «URL веб-приложения» (заканчивается на /exec) и пришлите нам в чат.</li>
+</ol>
+<p><button type="button" id="copy">Скопировать код</button></p>
+<pre id="code">var TO = 'ваша_почта@yandex.ru';
+
+function doPost(e) {
+  var d = JSON.parse(e.postData.contents);
+  var lines = [];
+  for (var k in d) {
+    if (k.charAt(0) !== '_' &amp;&amp; d[k]) lines.push(k + ': ' + d[k]);
+  }
+  MailApp.sendEmail(TO, 'Новая заявка с сайта', lines.join('\n'));
+  return ContentService.createTextOutput('ok');
+}</pre>
+<p>После этого подключим адрес к форме и попросим отправить пробную заявку.</p>
+</main>
+<script>document.getElementById('copy').onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById('code').textContent).then(function(){b.textContent='Скопировано'})}</script>
+</body></html>
