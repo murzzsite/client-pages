@@ -2,33 +2,53 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>SOROKA CATERING: файлы сайта и как разместить у себя</title>
 <style>
-body{margin:0;background:#f6f4ef;color:#1d2330;font:17px/1.6 system-ui,sans-serif}
+body{margin:0;background:#f6f4ef;color:#1d2330;font:17px/1.6 system-ui,"Segoe UI",sans-serif}
 main{max-width:680px;margin:0 auto;padding:28px 20px 60px}
 h1{font-size:26px;line-height:1.25}h2{font-size:19px;margin-top:30px}
 li{margin-bottom:8px}code{background:#fff;border:1px solid #e6e2d8;border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
-.btn{display:inline-block;background:#1f4fd1;color:#fff;text-decoration:none;border-radius:10px;padding:12px 20px;font-weight:600}
+.btn{display:inline-block;background:#1f4fd1;color:#fff;text-decoration:none;border-radius:10px;padding:12px 20px;font-weight:600;margin:0 8px 8px 0}
+@media print{body{background:#fff;font-size:13px}main{padding:0}h2{break-after:avoid}}
 </style></head><body><main>
 <h1>Ваш сайт: файлы и как разместить у себя</h1>
-<p>В архиве всё, из чего состоит сайт: страницы, оформление и фото.</p>
-<p><a class="btn" href="soroka-catering-site.zip" download>Скачать файлы сайта</a></p>
+<p>В архиве всё, из чего состоит сайт: страницы, оформление и фото. Файлы самого сайта лежат в папке <code>sait</code>.</p>
+<p><a class="btn" href="soroka-catering-site.zip" download>Скачать файлы сайта</a> <a class="btn" href="instrukciya.pdf">Инструкция в PDF</a></p>
+<h2>Что где лежит</h2>
+<ul>
+<li><code>index.html</code>: главная страница, все тексты, цены, отзывы и форма заявки.</li>
+<li><code>styles.css</code>: цвета и оформление.</li>
+<li><code>script.js</code>: калькулятор и отправка заявок.</li>
+<li>папка <code>img</code>: логотип и фото.</li>
+<li><code>privacy.html</code>: политика обработки данных.</li>
+<li><code>materials.html</code>, <code>scripts.html</code>, <code>presentation.html</code>, <code>outreach.html</code>, <code>obyavleniya.html</code>, <code>novogodnee.html</code>: ваши материалы для продаж и объявления.</li>
+</ul>
 
-<h2>Как разместить на своём аккаунте</h2>
+<h2>Вариант 1. Бесплатно на GitHub Pages</h2>
 <ol>
-<li>Скачайте архив на компьютер и распакуйте.</li>
-<li>Оформите на себя хостинг для обычного сайта и домен, например на reg.ru. Оплачиваются они вами.</li>
-<li>В панели хостинга откройте «Менеджер файлов» и папку сайта (обычно она называется <code>public_html</code> или по имени домена).</li>
-<li>Загрузите туда всё из распакованной папки, вместе с папкой <code>img</code>. Файл <code>index.html</code> должен лежать прямо в папке сайта.</li>
-<li>Включите в панели бесплатный SSL-сертификат и откройте свой адрес.</li>
-<li>В файлах <code>index.html</code>, <code>sitemap.xml</code> и <code>robots.txt</code> замените старый адрес сайта на новый: это нужно для поиска.</li>
+<li>Зарегистрируйтесь на <code>github.com</code> на свою почту. Имя пользователя будет частью адреса сайта.</li>
+<li>Создайте новый репозиторий, например <code>soroka-catering</code>, тип Public.</li>
+<li>Нажмите «Add file», затем «Upload files» и перетащите всё содержимое папки <code>sait</code>, вместе с папкой <code>img</code>. Нажмите «Commit changes».</li>
+<li>Откройте «Settings», раздел «Pages», выберите «Deploy from a branch», ветку <code>main</code> и нажмите «Save».</li>
+<li>Через несколько минут сайт откроется по адресу <code>ваше-имя.github.io/soroka-catering</code>.</li>
 </ol>
+
+<h2>Вариант 2. Свой хостинг и домен</h2>
+<ol>
+<li>Оформите на себя хостинг для обычного сайта и домен, например на reg.ru. Оплачиваются они вами.</li>
+<li>В панели хостинга откройте «Менеджер файлов» и папку сайта (обычно <code>public_html</code> или по имени домена).</li>
+<li>Загрузите туда всё из папки <code>sait</code>. Файл <code>index.html</code> должен лежать прямо в папке сайта.</li>
+<li>Включите бесплатный SSL-сертификат и откройте свой адрес.</li>
+</ol>
+
+<h2>После переноса</h2>
+<p>Замените старый адрес <code>murzzsite.github.io/soroka-catering</code> на новый в файлах <code>index.html</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>obyavleniya.html</code> и <code>novogodnee.html</code>. Счётчик посещений в эту копию не включён.</p>
 
 <h2>Как менять информацию самой</h2>
 <ol>
-<li>Тексты и цены: откройте <code>index.html</code> в Блокноте, найдите нужную фразу через Ctrl+F, замените и сохраните (кодировка UTF-8).</li>
+<li>Тексты и цены: откройте <code>index.html</code> в Блокноте, найдите нужную фразу через Ctrl+F, замените и сохраните (кодировка UTF-8). Цены для калькулятора лежат в <code>script.js</code>, их меняйте там же.</li>
 <li>Фото: положите новое в папку <code>img</code> под тем же именем, что у старого.</li>
-<li>Загрузите изменённый файл на хостинг вместо прежнего. Перед правкой сохраните копию.</li>
+<li>Загрузите изменённые файлы вместо прежних. Перед правкой сохраните копию. На GitHub это та же кнопка «Upload files».</li>
 </ol>
 
 <h2>Заявки с сайта</h2>
-<p>После переноса форма так же присылает заявки вам в Telegram, в бот <code>@formsfeedback_bot</code>, ничего перенастраивать не нужно. Чтобы проверить: заполните форму на сайте своими данными и нажмите «Отправить», сообщение придёт в этот бот.</p>
+<p>Заявки с формы приходят в Telegram, в чат с ботом <code>@formsfeedback_bot</code>. Ваш аккаунт к нему уже подключён. После переноса перенастраивать ничего не нужно. Для проверки заполните форму своими данными и отправьте: сообщение придёт в этот чат. Приём и пересылку заявок выполняет наш сервер, его адрес записан в <code>script.js</code>.</p>
 </main></body></html>
